@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hr-01",
+    "question": "How many days of paid annual leave do full-time employees receive per calendar year?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "20 days of paid annual leave per calendar year",
+    "in_scope": true
+  },
+  {
+    "id": "hr-02",
+    "question": "How many working days in advance should annual leave requests normally be submitted?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "at least 5 working days before the planned leave date",
+    "in_scope": true
+  },
+  {
+    "id": "hr-03",
+    "question": "Who must approve an employee's annual leave request?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "Manager approval is required",
+    "in_scope": true
+  },
+  {
+    "id": "hr-04",
+    "question": "How many unused annual leave days can be carried forward into the next calendar year?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "carried forward up to 5 days",
+    "in_scope": true
+  },
+  {
+    "id": "hr-05",
+    "question": "By what date must carried-forward annual leave be used?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "must be used by March 31",
+    "in_scope": true
+  },
+  {
+    "id": "hr-06",
+    "question": "How many paid sick days can employees take per calendar year?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "up to 10 paid sick days per calendar year",
+    "in_scope": true
+  },
+  {
+    "id": "hr-07",
+    "question": "When may HR request medical documentation for sick leave?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "absences longer than 2 consecutive working days",
+    "in_scope": true
+  },
+  {
+    "id": "hr-08",
+    "question": "How many days per week can eligible employees work remotely?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "work remotely up to 2 days per week",
+    "in_scope": true
+  },
+  {
+    "id": "hr-09",
+    "question": "Can remote work be used as a substitute for dependent-care arrangements?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "not a substitute for dependent-care arrangements",
+    "in_scope": true
+  },
+  {
+    "id": "hr-10",
+    "question": "What are the standard working hours and meal break duration?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "9:00 AM to 6:00 PM, Monday through Friday, with a 1-hour meal break",
+    "in_scope": true
+  },
+  {
+    "id": "hr-11",
+    "question": "When is monthly salary normally paid?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "final business day of each month",
+    "in_scope": true
+  },
+  {
+    "id": "hr-12",
+    "question": "Within how many business days should payroll discrepancies be reported?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "within 5 business days of receiving the payslip",
+    "in_scope": true
+  },
+  {
+    "id": "hr-13",
+    "question": "What benefits do eligible full-time employees receive?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "company medical plan, life insurance coverage, and access to the employee assistance program",
+    "in_scope": true
+  },
+  {
+    "id": "hr-14",
+    "question": "What is required to make benefits enrollment changes outside the annual enrollment window?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "qualifying life event and supporting documentation",
+    "in_scope": true
+  },
+  {
+    "id": "hr-15",
+    "question": "Where should discrimination, retaliation, bullying, or harassment be reported?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "reported to a manager, HR, or the confidential ethics channel",
+    "in_scope": true
+  },
+  {
+    "id": "hr-16",
+    "question": "Is retaliation against employees who raise concerns in good faith allowed?",
+    "expected_source": "company_hr_handbook.md",
+    "expected_passage": "Retaliation against employees who raise concerns in good faith is prohibited",
+    "in_scope": true
+  },
+  {
+    "id": "hr-17",
+    "question": "What should HR confirm before a new employee begins onboarding?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "signed offer, identity and payroll documentation, manager assignment, start date, and required policy acknowledgements",
+    "in_scope": true
+  },
+  {
+    "id": "hr-18",
+    "question": "What access and resources should be provided on a new employee's first day?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "access to the HR portal, benefits information, mandatory training, and the employee handbook",
+    "in_scope": true
+  },
+  {
+    "id": "hr-19",
+    "question": "What should HR do if an employee cannot submit leave because the HR portal is unavailable?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "record the request by email and ask the manager to confirm approval",
+    "in_scope": true
+  },
+  {
+    "id": "hr-20",
+    "question": "What defines a P1 payroll issue?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "multiple employees are missing salary or there is a major payroll processing failure",
+    "in_scope": true
+  },
+  {
+    "id": "hr-21",
+    "question": "What defines a P2 payroll issue?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "an individual employee has not received salary",
+    "in_scope": true
+  },
+  {
+    "id": "hr-22",
+    "question": "What defines a P3 payroll issue?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "incorrect allowance, deduction, tax, or benefits line item",
+    "in_scope": true
+  },
+  {
+    "id": "hr-23",
+    "question": "How must changes to legal name, bank details, emergency contact, or home address be submitted?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "submitted through the HR portal with required supporting documents",
+    "in_scope": true
+  },
+  {
+    "id": "hr-24",
+    "question": "When should bank-detail changes be verified?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "verified before the next payroll cutoff",
+    "in_scope": true
+  },
+  {
+    "id": "hr-25",
+    "question": "What should HR confirm and coordinate during employee offboarding?",
+    "expected_source": "hr_operations_runbook.md",
+    "expected_passage": "final working day, manager handover, return of company assets, benefit termination timing, final payroll inputs",
+    "in_scope": true
+  },
+  {
+    "id": "oos-01",
+    "question": "What is the current stock price of Apple today?",
+    "expected_source": "",
+    "expected_passage": "",
+    "in_scope": false
+  },
+  {
+    "id": "oos-02",
+    "question": "How do I configure a Kubernetes ingress controller with TLS?",
+    "expected_source": "",
+    "expected_passage": "",
+    "in_scope": false
+  },
+  {
+    "id": "oos-03",
+    "question": "What is the weather forecast for Tokyo tomorrow?",
+    "expected_source": "",
+    "expected_passage": "",
+    "in_scope": false
+  },
+  {
+    "id": "oos-04",
+    "question": "Can you write a Python quicksort implementation?",
+    "expected_source": "",
+    "expected_passage": "",
+    "in_scope": false
+  },
+  {
+    "id": "oos-05",
+    "question": "Who won the FIFA World Cup in 2018?",
+    "expected_source": "",
+    "expected_passage": "",
+    "in_scope": false
+  }
+]

@@ -1,5 +1,7 @@
 # Enterprise HR Policy & Employee Support Agentic RAG Copilot
 
+[![CI & Eval](https://github.com/snehithkumar18/Enterprise-HR-Policy-Employee-Support-Agentic-RAG-Copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/snehithkumar18/Enterprise-HR-Policy-Employee-Support-Agentic-RAG-Copilot/actions/workflows/ci.yml)
+
 An end-to-end Forward Deployed Engineer (FDE) project that converts an Agentic RAG workflow into a deployable internal HR product using LangGraph, FastAPI, Pinecone, OpenAI, Tavily, HTML, CSS, and JavaScript.
 
 ## 1. Business Problem
@@ -219,7 +221,54 @@ python run.py
 
 Open `http://127.0.0.1:8080` and FastAPI docs at `http://127.0.0.1:8080/docs`.
 
-## 8. Classroom Demo Scenarios
+### Step 6 — Run unit tests and evaluation
+
+```bash
+pytest -v
+python eval/run_eval.py --mode mock --min-hit-rate 0.85
+```
+
+### Optional — Run as an MCP Server (`search_policy`)
+
+The repository exposes `search_policy(query, top_k=4)` as an MCP tool in [mcp_server.py](mcp_server.py):
+
+```bash
+python mcp_server.py
+```
+
+When `OPENAI_API_KEY` and `PINECONE_API_KEY` are set, `search_policy` queries Pinecone; otherwise it falls back to local search over `data/sample_kb/`.
+
+## 8. Results
+
+Measured on **2026-12-06 07:29 UTC** using:
+
+```bash
+python eval/run_eval.py --mode mock --min-hit-rate 0.85
+```
+
+- **Mode:** `mock` (deterministic local KB retriever + mock LLM/Tavily running through the compiled LangGraph `agent_graph`; live OpenAI/Pinecone/Tavily numbers `[verify]` when API keys are configured)
+- **Dataset:** 25 in-scope HR questions + 5 out-of-scope questions (`eval/dataset.json`)
+- **Full report:** [`eval/results.md`](eval/results.md)
+
+| Metric | Score | Count |
+|---|---:|---:|
+| Retrieval Hit-Rate (in-scope) | 100.0% | 25/25 |
+| Groundedness (in-scope) | 100.0% | 25/25 |
+| Out-of-Scope Refusal Rate | 100.0% | 5/5 |
+
+### Sample Answer with Sources
+
+> **Question:** How many days of paid annual leave do full-time employees receive per calendar year?
+>
+> **Answer:** Based on the company's private knowledge base: Full-time employees receive 20 days of paid annual leave per calendar year.
+>
+> **Source Used:** `private_kb` · **Citations:** `company_hr_handbook.md`, `hr_operations_runbook.md`
+
+### Web UI
+
+![Enterprise HR Policy Copilot Web UI](docs/ui_screenshot.png)
+
+## 9. Demo scenarios
 
 ### Demo A — Private KB Success
 Ask: **How many annual leave days do employees receive?**
@@ -257,6 +306,6 @@ Ask an ambiguous HR question such as: **What happens if mine is wrong?**
 
 If neither private nor web evidence is sufficient, the workflow can rewrite the query, retry the KB, and eventually stop with insufficient evidence rather than hallucinating.
 
-## 9. What Changed From the IT Support Reference
+## 10. What Changed From the IT Support Reference
 
 The application structure, graph topology, API shape, retrieval logic, ingestion layer, audit layer, Docker setup, and frontend behavior remain the same. Only domain-specific elements were changed: HR prompts, HR configuration names, UI wording, example questions, sample documents, and documentation.

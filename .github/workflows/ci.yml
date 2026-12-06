@@ -27,7 +27,7 @@ jobs:
           pip install pytest mcp
 
       - name: Run unit tests
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Run RAG evaluation harness (mock mode)
         run: python eval/run_eval.py --mode mock --min-hit-rate 0.85
